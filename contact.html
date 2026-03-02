@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio | Contact</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+  <div class="container navbar">
+    <div class="brand">My<span>Portfolio</span></div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="qualification.html">Qualification</a>
+      
+      <a class="active" href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container section">
+  <section>
+    <h2>Contact Me</h2>
+    <p class="subtitle">Fill this form to send me a message.</p>
+
+    <div class="card" style="margin-top:12px; max-width:650px;">
+      <form id="contactForm">
+        <label for="name">Name</label>
+        <input id="name" type="text" placeholder="Your full name">
+
+        <label for="email">Email</label>
+        <input id="email" type="email" placeholder="you@example.com">
+
+        <label for="phone">Phone</label>
+        <input id="phone" type="text" placeholder="10 digit mobile number">
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" placeholder="Write your message here..."></textarea>
+
+        <div id="errorBox" class="error"></div>
+
+        <div class="btn-row" style="margin-top:14px;">
+          <button type="submit" class="btn primary">Submit</button>
+          <button type="reset" class="btn">Reset</button>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">© 2026 Devendra Baraniya</div>
+</footer>
+
+</body>
+</html>
